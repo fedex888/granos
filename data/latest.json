@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T18:23:52-03:00",
+  "generated_at": "2026-12-04T07:57:19-03:00",
   "fx": {
     "usd_ars": 1595.0,
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "source": "ArgentinaDatos/BNA"
   },
   "products": [
@@ -22,8 +22,8 @@
       "low_2y_date": "2025-07-08",
       "high_2y_usd": 217.5,
       "high_2y_date": "2025-02-04",
-      "avg_2y_usd": 188.33,
-      "percentile": 8.99,
+      "avg_2y_usd": 188.34,
+      "percentile": 9.01,
       "distance_from_low_pct": 4.12,
       "distance_from_high_pct": 22.73,
       "zscore": -1.13,
@@ -34,10 +34,10 @@
       "score_sell": 26,
       "signal_buy": "buy",
       "signal_sell": "none",
-      "explanation": "Maíz: está 4.1% arriba del mínimo de 2 años (USD 170.20/t). El promedio de 2 años es USD 188.33/t. Score 74/100.",
+      "explanation": "Maíz: está 4.1% arriba del mínimo de 2 años (USD 170.20/t). El promedio de 2 años es USD 188.34/t. Score 74/100.",
       "source": "BCR",
       "source_url": "https://www.cac.bcr.com.ar/es/precios-de-pizarra",
-      "updated_at": "2026-12-03T18:23:52-03:00"
+      "updated_at": "2026-12-04T07:57:19-03:00"
     },
     {
       "id": "soja",
@@ -54,8 +54,8 @@
       "low_2y_date": "2025-04-30",
       "high_2y_usd": 379.8,
       "high_2y_date": "2026-09-02",
-      "avg_2y_usd": 324.45,
-      "percentile": 88.37,
+      "avg_2y_usd": 324.51,
+      "percentile": 88.35,
       "distance_from_low_pct": 41.71,
       "distance_from_high_pct": 5.35,
       "zscore": 1.17,
@@ -69,7 +69,7 @@
       "explanation": "Soja: está 5.4% debajo del máximo de 2 años (USD 379.80/t). Score 81/100.",
       "source": "BCR",
       "source_url": "https://www.cac.bcr.com.ar/es/precios-de-pizarra",
-      "updated_at": "2026-12-03T18:23:52-03:00"
+      "updated_at": "2026-12-04T07:57:19-03:00"
     },
     {
       "id": "trigo",
@@ -86,8 +86,8 @@
       "low_2y_date": "2025-11-26",
       "high_2y_usd": 240.88,
       "high_2y_date": "2026-08-28",
-      "avg_2y_usd": 202.35,
-      "percentile": 34.32,
+      "avg_2y_usd": 202.37,
+      "percentile": 34.18,
       "distance_from_low_pct": 20.29,
       "distance_from_high_pct": 22.68,
       "zscore": -0.37,
@@ -101,7 +101,7 @@
       "explanation": "Trigo pan: percentil 34. Mínimo de 2 años USD 163.23/t, máximo USD 240.88/t. Sin señal clara.",
       "source": "BCR",
       "source_url": "https://www.cac.bcr.com.ar/es/precios-de-pizarra",
-      "updated_at": "2026-12-03T18:23:52-03:00"
+      "updated_at": "2026-12-04T07:57:19-03:00"
     },
     {
       "id": "girasol",
@@ -118,8 +118,8 @@
       "low_2y_date": "2025-04-24",
       "high_2y_usd": 541.31,
       "high_2y_date": "2026-10-26",
-      "avg_2y_usd": 392.43,
-      "percentile": 76.51,
+      "avg_2y_usd": 392.45,
+      "percentile": 76.46,
       "distance_from_low_pct": 51.03,
       "distance_from_high_pct": 19.47,
       "zscore": 0.92,
@@ -133,7 +133,7 @@
       "explanation": "Dato desactualizado (última operación 2026-10-13). No se genera alerta hasta actualizar.",
       "source": "BCR",
       "source_url": "https://www.cac.bcr.com.ar/es/precios-de-pizarra",
-      "updated_at": "2026-12-03T18:23:52-03:00"
+      "updated_at": "2026-12-04T07:57:19-03:00"
     }
   ]
 }
