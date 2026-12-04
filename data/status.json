@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "last_run_at": "2026-12-04T07:57:19-03:00",
+  "last_run_at": "2026-12-04T18:49:08-03:00",
   "status": "ok",
   "sources": [
     {
       "name": "FX",
       "ok": true,
-      "rows": 5814,
+      "rows": 5815,
       "error": null
     },
     {
       "name": "BCR",
       "ok": true,
-      "rows": 1896,
+      "rows": 1900,
       "error": null
     },
     {
@@ -27,8 +27,7 @@
     "girasol"
   ],
   "warnings": [
-    "BCR TC BNA divisa 1606.0 (2026-12-02) vs FX 1595.0",
-    "girasol: sin operado reciente (quality=estimated)",
-    "FCM: 1 enviadas"
+    "BCR TC BNA divisa 1609.0 (2026-12-03) vs FX 1595.0",
+    "girasol: sin operado reciente (quality=estimated)"
   ]
 }
