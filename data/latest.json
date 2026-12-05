@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T18:49:08-03:00",
+  "generated_at": "2026-12-05T00:24:40-03:00",
   "fx": {
     "usd_ars": 1595.0,
     "date": "2026-12-04",
@@ -22,8 +22,8 @@
       "low_2y_date": "2025-07-08",
       "high_2y_usd": 217.5,
       "high_2y_date": "2025-02-04",
-      "avg_2y_usd": 188.32,
-      "percentile": 21.63,
+      "avg_2y_usd": 188.33,
+      "percentile": 21.67,
       "distance_from_low_pct": 6.09,
       "distance_from_high_pct": 20.45,
       "zscore": -0.79,
@@ -37,7 +37,7 @@
       "explanation": "Maíz: percentil 22. Mínimo de 2 años USD 170.20/t, máximo USD 217.50/t. Sin señal clara.",
       "source": "BCR",
       "source_url": "https://www.cac.bcr.com.ar/es/precios-de-pizarra",
-      "updated_at": "2026-12-04T18:49:08-03:00"
+      "updated_at": "2026-12-05T00:24:40-03:00"
     },
     {
       "id": "soja",
@@ -54,8 +54,8 @@
       "low_2y_date": "2025-04-30",
       "high_2y_usd": 379.8,
       "high_2y_date": "2026-09-02",
-      "avg_2y_usd": 324.58,
-      "percentile": 88.37,
+      "avg_2y_usd": 324.64,
+      "percentile": 88.35,
       "distance_from_low_pct": 41.71,
       "distance_from_high_pct": 5.35,
       "zscore": 1.16,
@@ -69,7 +69,7 @@
       "explanation": "Soja: está 5.4% debajo del máximo de 2 años (USD 379.80/t). Score 81/100.",
       "source": "BCR",
       "source_url": "https://www.cac.bcr.com.ar/es/precios-de-pizarra",
-      "updated_at": "2026-12-04T18:49:08-03:00"
+      "updated_at": "2026-12-05T00:24:40-03:00"
     },
     {
       "id": "trigo",
@@ -86,8 +86,8 @@
       "low_2y_date": "2025-11-26",
       "high_2y_usd": 240.88,
       "high_2y_date": "2026-08-28",
-      "avg_2y_usd": 202.36,
-      "percentile": 41.47,
+      "avg_2y_usd": 202.38,
+      "percentile": 41.35,
       "distance_from_low_pct": 22.37,
       "distance_from_high_pct": 20.59,
       "zscore": -0.16,
@@ -101,7 +101,7 @@
       "explanation": "Trigo pan: percentil 41. Mínimo de 2 años USD 163.23/t, máximo USD 240.88/t. Sin señal clara.",
       "source": "BCR",
       "source_url": "https://www.cac.bcr.com.ar/es/precios-de-pizarra",
-      "updated_at": "2026-12-04T18:49:08-03:00"
+      "updated_at": "2026-12-05T00:24:40-03:00"
     },
     {
       "id": "girasol",
@@ -118,8 +118,8 @@
       "low_2y_date": "2025-04-24",
       "high_2y_usd": 541.31,
       "high_2y_date": "2026-10-26",
-      "avg_2y_usd": 392.58,
-      "percentile": 76.3,
+      "avg_2y_usd": 392.6,
+      "percentile": 76.25,
       "distance_from_low_pct": 49.63,
       "distance_from_high_pct": 20.58,
       "zscore": 0.85,
@@ -133,7 +133,7 @@
       "explanation": "Dato desactualizado (última operación 2026-10-13). No se genera alerta hasta actualizar.",
       "source": "BCR",
       "source_url": "https://www.cac.bcr.com.ar/es/precios-de-pizarra",
-      "updated_at": "2026-12-04T18:49:08-03:00"
+      "updated_at": "2026-12-05T00:24:40-03:00"
     }
   ]
 }
