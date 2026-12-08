@@ -97,5 +97,16 @@
     "score": 74,
     "message": "Maíz: está 4.1% arriba del mínimo de 2 años (USD 170.20/t). Score 74/100.",
     "created_at": "2026-12-04T07:57:31-03:00"
+  },
+  {
+    "id": "soja-sell-2026-12-08",
+    "product": "soja",
+    "direction": "sell",
+    "tier": "sell",
+    "price_usd": 360.5,
+    "price_ars": 575000.0,
+    "score": 81,
+    "message": "Soja: está 5.3% debajo del máximo de 2 años (USD 379.80/t). Score 81/100.",
+    "created_at": "2026-12-08T00:22:13-03:00"
   }
 ]
