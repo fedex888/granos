@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "last_run_at": "2026-12-08T04:27:58-03:00",
+  "last_run_at": "2026-12-08T21:33:14-03:00",
   "status": "ok",
   "sources": [
     {
       "name": "FX",
       "ok": true,
-      "rows": 5818,
+      "rows": 5819,
       "error": null
     },
     {
