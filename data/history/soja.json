@@ -4,14 +4,6 @@
   "unit": "USD/t",
   "points": [
     {
-      "date": "2024-12-09",
-      "price_ars": 295100.0,
-      "price_usd": 296.29,
-      "fx_usd_ars": 996.0,
-      "quality": "operated",
-      "source": "BCR"
-    },
-    {
       "date": "2024-12-10",
       "price_ars": 297000.0,
       "price_usd": 298.04,
@@ -3374,8 +3366,8 @@
     {
       "date": "2026-09-16",
       "price_ars": 558000.0,
-      "price_usd": 377.03,
-      "fx_usd_ars": 1480.0,
+      "price_usd": 375.76,
+      "fx_usd_ars": 1485.0,
       "quality": "operated",
       "source": "BCR"
     },
@@ -3406,16 +3398,16 @@
     {
       "date": "2026-09-24",
       "price_ars": 562000.0,
-      "price_usd": 378.45,
-      "fx_usd_ars": 1485.0,
+      "price_usd": 377.18,
+      "fx_usd_ars": 1490.0,
       "quality": "operated",
       "source": "BCR"
     },
     {
       "date": "2026-09-25",
       "price_ars": 565000.0,
-      "price_usd": 379.19,
-      "fx_usd_ars": 1490.0,
+      "price_usd": 377.93,
+      "fx_usd_ars": 1495.0,
       "quality": "operated",
       "source": "BCR"
     },
@@ -3438,24 +3430,24 @@
     {
       "date": "2026-09-30",
       "price_ars": 559000.0,
-      "price_usd": 373.91,
-      "fx_usd_ars": 1495.0,
+      "price_usd": 375.17,
+      "fx_usd_ars": 1490.0,
       "quality": "operated",
       "source": "BCR"
     },
     {
       "date": "2026-10-01",
       "price_ars": 552500.0,
-      "price_usd": 370.81,
-      "fx_usd_ars": 1490.0,
+      "price_usd": 369.57,
+      "fx_usd_ars": 1495.0,
       "quality": "operated",
       "source": "BCR"
     },
     {
       "date": "2026-10-02",
       "price_ars": 554000.0,
-      "price_usd": 370.57,
-      "fx_usd_ars": 1495.0,
+      "price_usd": 371.81,
+      "fx_usd_ars": 1490.0,
       "quality": "operated",
       "source": "BCR"
     },
@@ -3494,8 +3486,8 @@
     {
       "date": "2026-10-09",
       "price_ars": 560000.0,
-      "price_usd": 375.84,
-      "fx_usd_ars": 1490.0,
+      "price_usd": 377.1,
+      "fx_usd_ars": 1485.0,
       "quality": "operated",
       "source": "BCR"
     },
@@ -3518,21 +3510,13 @@
     {
       "date": "2026-10-15",
       "price_ars": 560000.0,
-      "price_usd": 377.1,
-      "fx_usd_ars": 1485.0,
-      "quality": "operated",
-      "source": "BCR"
-    },
-    {
-      "date": "2026-10-16",
-      "price_ars": 552000.0,
-      "price_usd": 372.97,
+      "price_usd": 378.38,
       "fx_usd_ars": 1480.0,
       "quality": "operated",
       "source": "BCR"
     },
     {
-      "date": "2026-10-19",
+      "date": "2026-10-16",
       "price_ars": 552000.0,
       "price_usd": 371.72,
       "fx_usd_ars": 1485.0,
@@ -3540,10 +3524,18 @@
       "source": "BCR"
     },
     {
+      "date": "2026-10-19",
+      "price_ars": 552000.0,
+      "price_usd": 370.47,
+      "fx_usd_ars": 1490.0,
+      "quality": "operated",
+      "source": "BCR"
+    },
+    {
       "date": "2026-10-20",
       "price_ars": 550000.0,
-      "price_usd": 369.13,
-      "fx_usd_ars": 1490.0,
+      "price_usd": 367.89,
+      "fx_usd_ars": 1495.0,
       "quality": "operated",
       "source": "BCR"
     },
@@ -3558,8 +3550,8 @@
     {
       "date": "2026-10-22",
       "price_ars": 550000.0,
-      "price_usd": 367.89,
-      "fx_usd_ars": 1495.0,
+      "price_usd": 366.67,
+      "fx_usd_ars": 1500.0,
       "quality": "operated",
       "source": "BCR"
     },
@@ -3574,8 +3566,8 @@
     {
       "date": "2026-10-26",
       "price_ars": 555000.0,
-      "price_usd": 370.0,
-      "fx_usd_ars": 1500.0,
+      "price_usd": 367.55,
+      "fx_usd_ars": 1510.0,
       "quality": "operated",
       "source": "BCR"
     },
@@ -3598,16 +3590,16 @@
     {
       "date": "2026-11-02",
       "price_ars": 542000.0,
-      "price_usd": 358.94,
-      "fx_usd_ars": 1510.0,
+      "price_usd": 357.76,
+      "fx_usd_ars": 1515.0,
       "quality": "operated",
       "source": "BCR"
     },
     {
       "date": "2026-11-03",
       "price_ars": 540500.0,
-      "price_usd": 356.77,
-      "fx_usd_ars": 1515.0,
+      "price_usd": 355.59,
+      "fx_usd_ars": 1520.0,
       "quality": "operated",
       "source": "BCR"
     },
@@ -3670,8 +3662,8 @@
     {
       "date": "2026-11-16",
       "price_ars": 545000.0,
-      "price_usd": 358.55,
-      "fx_usd_ars": 1520.0,
+      "price_usd": 357.38,
+      "fx_usd_ars": 1525.0,
       "quality": "operated",
       "source": "BCR"
     },
@@ -3686,48 +3678,48 @@
     {
       "date": "2026-11-18",
       "price_ars": 550000.0,
-      "price_usd": 360.66,
-      "fx_usd_ars": 1525.0,
-      "quality": "operated",
-      "source": "BCR"
-    },
-    {
-      "date": "2026-11-19",
-      "price_ars": 550000.0,
       "price_usd": 359.48,
       "fx_usd_ars": 1530.0,
       "quality": "operated",
       "source": "BCR"
     },
     {
+      "date": "2026-11-19",
+      "price_ars": 550000.0,
+      "price_usd": 358.31,
+      "fx_usd_ars": 1535.0,
+      "quality": "operated",
+      "source": "BCR"
+    },
+    {
       "date": "2026-11-20",
       "price_ars": 560000.0,
-      "price_usd": 364.82,
-      "fx_usd_ars": 1535.0,
+      "price_usd": 361.29,
+      "fx_usd_ars": 1550.0,
       "quality": "operated",
       "source": "BCR"
     },
     {
       "date": "2026-11-24",
       "price_ars": 570000.0,
-      "price_usd": 367.74,
-      "fx_usd_ars": 1550.0,
+      "price_usd": 364.22,
+      "fx_usd_ars": 1565.0,
       "quality": "operated",
       "source": "BCR"
     },
     {
       "date": "2026-11-25",
       "price_ars": 574700.0,
-      "price_usd": 367.22,
-      "fx_usd_ars": 1565.0,
+      "price_usd": 363.73,
+      "fx_usd_ars": 1580.0,
       "quality": "operated",
       "source": "BCR"
     },
     {
       "date": "2026-11-26",
       "price_ars": 570000.0,
-      "price_usd": 360.76,
-      "fx_usd_ars": 1580.0,
+      "price_usd": 361.9,
+      "fx_usd_ars": 1575.0,
       "quality": "operated",
       "source": "BCR"
     },
@@ -3742,16 +3734,16 @@
     {
       "date": "2026-11-30",
       "price_ars": 570000.0,
-      "price_usd": 361.9,
-      "fx_usd_ars": 1575.0,
+      "price_usd": 360.76,
+      "fx_usd_ars": 1580.0,
       "quality": "operated",
       "source": "BCR"
     },
     {
       "date": "2026-12-01",
       "price_ars": 580000.0,
-      "price_usd": 367.09,
-      "fx_usd_ars": 1580.0,
+      "price_usd": 363.64,
+      "fx_usd_ars": 1595.0,
       "quality": "operated",
       "source": "BCR"
     },
@@ -3765,6 +3757,14 @@
     },
     {
       "date": "2026-12-03",
+      "price_ars": 575000.0,
+      "price_usd": 360.5,
+      "fx_usd_ars": 1595.0,
+      "quality": "operated",
+      "source": "BCR"
+    },
+    {
+      "date": "2026-12-04",
       "price_ars": 575000.0,
       "price_usd": 360.5,
       "fx_usd_ars": 1595.0,
