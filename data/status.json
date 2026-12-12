@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "last_run_at": "2026-12-11T08:26:30-03:00",
+  "last_run_at": "2026-12-12T03:56:49-03:00",
   "status": "ok",
   "sources": [
     {
       "name": "FX",
       "ok": true,
-      "rows": 5820,
+      "rows": 5822,
       "error": null
     },
     {
       "name": "BCR",
       "ok": true,
-      "rows": 1888,
+      "rows": 1890,
       "error": null
     },
     {
@@ -25,6 +25,6 @@
   "products_updated": 4,
   "stale_products": [],
   "warnings": [
-    "BCR TC BNA divisa 1616.0 (2026-12-09) vs FX 1600.0"
+    "BCR TC BNA divisa 1619.0 (2026-12-10) vs FX 1605.0"
   ]
 }
