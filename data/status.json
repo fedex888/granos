@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run_at": "2026-12-16T03:54:22-03:00",
+  "last_run_at": "2026-12-16T06:44:06-03:00",
   "status": "ok",
   "sources": [
     {
@@ -25,7 +25,6 @@
   "products_updated": 4,
   "stale_products": [],
   "warnings": [
-    "BCR TC BNA divisa 1620.0 (2026-12-14) vs FX 1605.0",
-    "FCM: 1 enviadas"
+    "BCR TC BNA divisa 1620.0 (2026-12-14) vs FX 1605.0"
   ]
 }
