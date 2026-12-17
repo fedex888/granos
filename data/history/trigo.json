@@ -4,14 +4,6 @@
   "unit": "USD/t",
   "points": [
     {
-      "date": "2024-12-16",
-      "price_ars": 195000.0,
-      "price_usd": 194.61,
-      "fx_usd_ars": 1002.0,
-      "quality": "operated",
-      "source": "BCR"
-    },
-    {
       "date": "2024-12-17",
       "price_ars": 196000.0,
       "price_usd": 195.51,
@@ -3792,6 +3784,14 @@
       "price_ars": 339360.0,
       "price_usd": 211.44,
       "fx_usd_ars": 1605.0,
+      "quality": "operated",
+      "source": "BCR"
+    },
+    {
+      "date": "2026-12-16",
+      "price_ars": 330000.0,
+      "price_usd": 206.9,
+      "fx_usd_ars": 1595.0,
       "quality": "operated",
       "source": "BCR"
     }
