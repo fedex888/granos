@@ -3778,6 +3778,14 @@
       "fx_usd_ars": 1600.0,
       "quality": "operated",
       "source": "BCR"
+    },
+    {
+      "date": "2026-12-21",
+      "price_ars": 328650.0,
+      "price_usd": 204.77,
+      "fx_usd_ars": 1605.0,
+      "quality": "operated",
+      "source": "BCR"
     }
   ]
 }
