@@ -1,5 +1,17 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T23:17:43-03:00",
-  "alerts": []
+  "generated_at": "2026-12-24T16:47:00-03:00",
+  "alerts": [
+    {
+      "id": "soja-sell-2026-12-24",
+      "product": "soja",
+      "direction": "sell",
+      "tier": "sell",
+      "price_usd": 359.5,
+      "price_ars": 577000.0,
+      "score": 80,
+      "message": "Soja: está 5.7% debajo del máximo de 2 años (USD 379.80/t). Score 80/100.",
+      "created_at": "2026-12-24T16:47:15-03:00"
+    }
+  ]
 }
