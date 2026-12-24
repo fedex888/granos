@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run_at": "2026-12-23T16:47:14-03:00",
+  "last_run_at": "2026-12-23T23:17:43-03:00",
   "status": "ok",
   "sources": [
     {
@@ -17,9 +17,9 @@
     },
     {
       "name": "MAGyP",
-      "ok": true,
-      "rows": 6,
-      "error": null
+      "ok": false,
+      "rows": 0,
+      "error": "Client error '404 Not Found' for url 'https://www.magyp.gob.ar/sitio/areas/ss_mercados_agropecuarios/areas/granos/_archivos/000056_Precios%20Locales/000020_Precios%20C%C3%A1mara%20-%20Diario/000001_Cotizaciones%20de%20Pizarra%20sobre%20Puerto%20-%20Precios%20C%C3%A1maras.php?accion=imp'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
     }
   ],
   "products_updated": 4,
