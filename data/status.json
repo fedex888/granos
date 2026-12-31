@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "last_run_at": "2026-12-30T23:15:44-03:00",
+  "last_run_at": "2026-12-31T17:47:33-03:00",
   "status": "ok",
   "sources": [
     {
       "name": "FX",
       "ok": true,
-      "rows": 5840,
+      "rows": 5841,
       "error": null
     },
     {
       "name": "BCR",
       "ok": true,
-      "rows": 1897,
+      "rows": 1893,
       "error": null
     },
     {
